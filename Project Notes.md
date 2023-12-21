@@ -2,11 +2,11 @@
 
 ## Table of contents
 
-- [Introduction](<Introduction.md>)
+- [Introduction](<Home.md>)
   - [What's new](<Whatsnew.md>)
-  - [System Requirements](<SystemRequirements.md>)
   - [Cornerstone Installation and Setup](<CornerstoneInstallationandSetup.md>)
   - [Getting Started](<GettingStarted.md>)
+  - [System Requirements](<SystemRequirements.md>)
 - [Overview of the user interface](<Overviewoftheuserinterface.md>)
   - [File Menu](<FileMenu.md>)
   - [Edit Menu](<EditMenu.md>)

@@ -39,6 +39,8 @@ Comments can be multiple lines.&nbsp; When you add a new comment it defaults the
 
 1. From the [Item Tracker Page](<ItemTrackerPanel.md>) or [Project Notes Page](<NotesPage.md>), double click the **Action** or **Tracker Item** row counter.
 
+&nbsp;
+
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Converting Word Documents to eBooks: A Step-by-Step Guide with HelpNDoc](<https://www.helpndoc.com/step-by-step-guides/how-to-convert-a-word-docx-file-to-an-epub-or-kindle-ebook/>)_

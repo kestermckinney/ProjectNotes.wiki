@@ -25,3 +25,9 @@ Project managers spend much of their time accounting, tracking and reporting tas
 * Creating Status Reports in Excel (Windows Only)
 * Creating Notes Reports in Excel (Windows Only)
 * Creating Item Tracking Reports in Excel (Windows Only)
+
+&nbsp;
+
+
+***
+_Created with the Personal Edition of HelpNDoc: [How to Protect Your PDFs with Encryption and Passwords](<https://www.helpndoc.com/step-by-step-guides/how-to-generate-an-encrypted-password-protected-pdf-document/>)_

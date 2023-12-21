@@ -44,6 +44,8 @@ The **Send Project Email** plugin automatically populates the subject of your em
 1. Edit your email contents in **Outlook**.
 1. Click **Send** to send the email.
 
+&nbsp;
+
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Experience a User-Friendly Interface with HelpNDoc's Documentation Tool](<https://www.helpndoc.com/feature-tour/stunning-user-interface/>)_

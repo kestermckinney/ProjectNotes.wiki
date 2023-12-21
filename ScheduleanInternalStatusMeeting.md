@@ -14,5 +14,8 @@ The **Schedule Internal Status** plugin automatically populates the title of you
 1. Edit your meeting time and contents in **Outlook**.
 1. Click **Send** to send the email.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Write eBooks for the Kindle](<https://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle>)_

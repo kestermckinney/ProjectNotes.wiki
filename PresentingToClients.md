@@ -14,5 +14,8 @@ There two different items that can be marked as internal: Meeting Notes and Trac
 
 1. From the **View** menu, choose **Show Internal Items**.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Make your documentation accessible on any device with HelpNDoc](<https://www.helpndoc.com/feature-tour/produce-html-websites/>)_

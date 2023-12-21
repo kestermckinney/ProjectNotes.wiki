@@ -38,8 +38,6 @@ To navigate to the Client List Page, select **Clients** from the **View** menu.&
 
 &nbsp;
 
-&nbsp;
-
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Make Your PDFs More Secure with Encryption and Password Protection](<https://www.helpndoc.com/step-by-step-guides/how-to-generate-an-encrypted-password-protected-pdf-document/>)_

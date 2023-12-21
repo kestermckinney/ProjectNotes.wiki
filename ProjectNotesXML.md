@@ -89,6 +89,8 @@ The XML document follows a parent child heiarchy that corresponds to the record 
 | lookupvalue | Attribute | In many cases a record relates to another record.&nbsp; For example People and Clients, are related by their record id.&nbsp; To relate records on import, this value should contain the corresponding name.&nbsp; For example:&nbsp; The project\_id field should have this value set to the project\_number.&nbsp; The client\_id field should have this value set to the client name.&nbsp; The people\_id should have this field set to the people name. | Yes |
 
 
+&nbsp;
+
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Save time and frustration with HelpNDoc's WinHelp HLP to CHM conversion feature](<https://www.helpndoc.com/step-by-step-guides/how-to-convert-a-hlp-winhelp-help-file-to-a-chm-html-help-help-file/>)_

@@ -14,6 +14,8 @@ The **Send Meeting Email** plugin automatically populates the subject of your em
 1. Edit your email contents in **Outlook**.
 1. Click **Send** to send the email.
 
+&nbsp;
+
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Transform Your Word Doc into a Professional-Quality eBook with HelpNDoc](<https://www.helpndoc.com/step-by-step-guides/how-to-convert-a-word-docx-file-to-an-epub-or-kindle-ebook/>)_

@@ -14,5 +14,8 @@ The **Schedule Customer Kickoff** plugin automatically populates the title of yo
 1. Edit your meeting time and contents in **Outlook**.
 1. Click **Send** to send the email.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Generate EPub eBooks with ease](<https://www.helpndoc.com/create-epub-ebooks>)_

@@ -109,5 +109,8 @@ It is important to record who attended a meeting to make sure the team is commun
 
 1. Choose the **Team Member**.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Quickly and Easily Convert Your Word Document to an ePub or Kindle eBook](<https://www.helpndoc.com/step-by-step-guides/how-to-convert-a-word-docx-file-to-an-epub-or-kindle-ebook/>)_

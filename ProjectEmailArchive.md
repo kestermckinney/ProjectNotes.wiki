@@ -18,5 +18,8 @@ The plugin looks for a **File/Folder Location** with a description of ***"Projec
 1. Choose **Archive Project Email**.
 1. Click **Yes** to continue.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Upgrade your help files and your workflow with HelpNDoc's WinHelp HLP to CHM conversion](<https://www.helpndoc.com/step-by-step-guides/how-to-convert-a-hlp-winhelp-help-file-to-a-chm-html-help-help-file/>)_

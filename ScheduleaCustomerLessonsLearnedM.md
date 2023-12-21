@@ -14,5 +14,8 @@ The **Schedule Customer Lessons Learned** plugin automatically populates the tit
 1. Edit your meeting time and contents in **Outlook**.
 1. Click **Send** to send the email.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Streamline your documentation process with HelpNDoc's HTML5 template](<https://www.helpndoc.com/feature-tour/produce-html-websites/>)_

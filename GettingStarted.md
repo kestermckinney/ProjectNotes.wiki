@@ -28,7 +28,7 @@ Project notes helps you find and generate artifacts related to your project.&nbs
 
 # Populating Your Project Data And Plugins
 
-Once you have configured Project Notes you are ready to start populating project data.&nbsp; Take a look at Creating Your First Project for a complete walk through.&nbsp; Your edition of Project Notes may include custom plugins specific to your organization.&nbsp; These plugins may import project information from other enterprise systems within your organization.
+Once you have configured Project Notes you are ready to start populating project data.&nbsp; Your edition of Project Notes may include custom plugins specific to your organization.&nbsp; These plugins may import project information from other enterprise systems within your organization.
 
 &nbsp;
 

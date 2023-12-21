@@ -47,6 +47,8 @@ The toolbar provides a quick way for you to access some of the more common funct
 | ![Image](<lib/NewItem63.png>) | Select the font size for the selected text. Only applicable for meeting notes. |
 
 
+&nbsp;
+
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Easily create iPhone documentation](<https://www.helpndoc.com/feature-tour/iphone-website-generation>)_
