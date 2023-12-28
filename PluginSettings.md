@@ -2,15 +2,15 @@
 
 # Controlling Active Plugins
 
-The Plugin Settings window lists all of the available plugins and the events that they are tied to.&nbsp; The Plugin Description text box contains an explanation of what the plugin does.&nbsp; When Project Notes starts it looks through the "plugins" folder and loads all of the ".py" files into the [Python](<http://www.python.org>) interpreter.&nbsp; The Python files contain the information displayed on the Plugin Settings window.&nbsp; By default any new plugins found are set as enabled and stored in your personal operating system profile.&nbsp; In Windows, this is the registry and on MacOS and Linux systems this is a configuration file.
+The Plugin Settings window lists all of the available plugins and the events that they are tied to. > The Plugin Description text box contains an explanation of what the plugin does. > When Project Notes starts it looks through the "plugins" folder and loads all of the ".py" files into the [Python](<http://www.python.org>) interpreter. > The Python files contain the information displayed on the Plugin Settings window. > By default any new plugins found are set as enabled and stored in your personal operating system profile. > In Windows, this is the registry and on MacOS and Linux systems this is a configuration file.
 
-&nbsp;
+ >
 
 **Events**
 
-The Python script specifies which events it will handle.&nbsp; The table below describes the different events available.
+The Python script specifies which events it will handle. > The table below describes the different events available.
 
-&nbsp;
+ >
 
 | **Event** | **Description** |
 | --- | --- |
@@ -24,15 +24,15 @@ The Python script specifies which events it will handle.&nbsp; The table below d
 | event\_data\_rightclick | Makes the plugin appear in the Right-Click on a list, and is called when the menu option is chosen. |
 
 
-&nbsp;
+ >
 
-&nbsp;
+ >
 
 **Properties**
 
-Each plugin can have it's own settings.&nbsp; Settings are stored in the registry on Windows computers and in a configuration file on MacOS and Linux computers.&nbsp; Settings values are stored as text. The settings in the [Global Settings](<GlobalSettings.md>) plugin are shared by multiple plugins.
+Each plugin can have it's own settings. > Settings are stored in the registry on Windows computers and in a configuration file on MacOS and Linux computers. > Settings values are stored as text. The settings in the [Global Settings](<GlobalSettings>) plugin are shared by multiple plugins.
 
-&nbsp;
+ >
 
 **To change a property:**
 
@@ -42,17 +42,17 @@ Each plugin can have it's own settings.&nbsp; Settings are stored in the registr
 1. Type in the property value.
 1. Click **Close**.
 
-&nbsp;
+ >
 
 **To enable or disabled a plugin:**
 
 1. From Project Notes **Plugins** menu choose **Loaded Plugin Settings**.
 1. Select the plugin from the list of **Plugins**.
-1. Check the **Enabled** check box to enable the plugin.&nbsp; Uncheck the **Enabled** check box to disable the plugin.
+1. Check the **Enabled** check box to enable the plugin. > Uncheck the **Enabled** check box to disable the plugin.
 1. Type in the property value.
 1. Click **Close**.
 
-&nbsp;
+ >
 
 
 ***

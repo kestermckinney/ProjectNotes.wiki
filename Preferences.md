@@ -2,9 +2,9 @@
 
 # Setting Yourself Up As The Project Manager
 
-Project Notes excludes specific groups when constructing communications.&nbsp; Some communications are intended for internal use while others are for internal and customer.&nbsp; By specifying the Project Manager and the Managing Company, Project Notes can identify the correct recipients.
+Project Notes excludes specific groups when constructing communications. > Some communications are intended for internal use while others are for internal and customer. > By specifying the Project Manager and the Managing Company, Project Notes can identify the correct recipients.
 
-&nbsp;
+ >
 
 **To specify the Project Manager and Managing Company:**
 
@@ -13,7 +13,7 @@ Project Notes excludes specific groups when constructing communications.&nbsp; S
 1. Select the **Managing Company** from the drop down.
 1. Click the **OK** button to save the settings.
 
-&nbsp;
+ >
 
 
 ***

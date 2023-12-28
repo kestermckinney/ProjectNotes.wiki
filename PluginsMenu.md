@@ -2,19 +2,19 @@
 
 # Managing Python Scripts
 
-The Plugins menu provides a way to view, execute, enable, and disable plugins.&nbsp; The Plugins menu as well as many other context menus can be customized by using a Python script.&nbsp; To learn how to customize Project Notes see [Adding Functionality](<AddingFunctionality.md>).&nbsp; The **View Console** option displays a windows that shows all console output from executing Python scripts.
+The Plugins menu provides a way to view, execute, enable, and disable plugins. > The Plugins menu as well as many other context menus can be customized by using a Python script. > To learn how to customize Project Notes see [Adding Functionality](<AddingFunctionality>). > The **View Console** option displays a windows that shows all console output from executing Python scripts.
 
-&nbsp;
+ >
 
 All menu items below the divider line in the Plugins menu have been added by a Python script.
 
-&nbsp;
+ >
 
 **Enabling and Disabling Plugins**
 
-Plugins may be enabled or disabled.&nbsp; You may find a plugin that loads on startup takes too long.&nbsp; You may also find that there are plugins you don't use.&nbsp; You can enable and disable plugins from the **Plugin Settings** dialog.&nbsp; Note: Plugin scripts are loaded when Project Notes loads.&nbsp; Disabling a script only disables any Events from being called and corresponding context menus from being displayed.&nbsp; The plugin script will still be loaded into memory.
+Plugins may be enabled or disabled. > You may find a plugin that loads on startup takes too long. > You may also find that there are plugins you don't use. > You can enable and disable plugins from the **Plugin Settings** dialog. > Note: Plugin scripts are loaded when Project Notes loads. > Disabling a script only disables any Events from being called and corresponding context menus from being displayed. > The plugin script will still be loaded into memory.
 
-&nbsp;
+ >
 
 **To enable or disable a plugin:**
 
@@ -25,9 +25,9 @@ Plugins may be enabled or disabled.&nbsp; You may find a plugin that loads on st
 
 # Understanding Plugin Settings
 
-Each plugin can have its own settings.&nbsp; When the plugin is called, the **Plugin Settings** name is a global variable that is passed to the Python script.&nbsp; The name must be a valid Python variable name.&nbsp; See Python Scripting to learn more about about to write Python scripts.
+Each plugin can have its own settings. > When the plugin is called, the **Plugin Settings** name is a global variable that is passed to the Python script. > The name must be a valid Python variable name. > See Python Scripting to learn more about about to write Python scripts.
 
-&nbsp;
+ >
 
 **To change a plugin setting:**
 
@@ -37,7 +37,7 @@ Each plugin can have its own settings.&nbsp; When the plugin is called, the **Pl
 1. Type in the new property value.
 1. Click **Apply**.
 
-&nbsp;
+ >
 
 
 ***

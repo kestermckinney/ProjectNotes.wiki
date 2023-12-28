@@ -4,54 +4,54 @@
 
 The File menu contains items needed for database file operations.
 
-&nbsp;
+ >
 
 **Creating a new database**
 
-Typically you will only use one database.&nbsp; It is good idea to store the database on a local drive, that is backed up on a regular basis.&nbsp; Drive services such as iCloud and OneDrive are an ideal solution.
+Typically you will only use one database. > It is good idea to store the database on a local drive, that is backed up on a regular basis. > Drive services such as iCloud and OneDrive are an ideal solution.
 
-&nbsp;
+ >
 
 **To create a new database:**
 
-1. From the Project Notes **File** menu choose **New Database...**&nbsp; You can place your new database anywhere.&nbsp; Keeping your database file in a local file location is ideal, so you can access your project information on the go.&nbsp; Using a location such as iCloud or One drive will keep you database backed up to a remote location.
+1. From the Project Notes **File** menu choose **New Database...** > You can place your new database anywhere. > Keeping your database file in a local file location is ideal, so you can access your project information on the go. > Using a location such as iCloud or One drive will keep you database backed up to a remote location.
 1. Select the location to store your database file.
 1. Type the name of your database without a file extension.
 1. Click **Save**.
 
-&nbsp;
+ >
 
 **Opening a database**
 
-It may be necessary to switch to a different database, or open an existing database after a fresh install.&nbsp; Project Notes keeps track of the last database opened and will automatically open it on startup.
+It may be necessary to switch to a different database, or open an existing database after a fresh install. > Project Notes keeps track of the last database opened and will automatically open it on startup.
 
-&nbsp;
+ >
 
 **To open a database:**
 
-1. From the Project Notes **File** menu choose **Open Database...**&nbsp; or click the Open Database icon on the toolbar.
+1. From the Project Notes **File** menu choose **Open Database...** > or click the Open Database icon on the toolbar.
 1. Select the location of your database file.
 1. Click **Open**.
 
-&nbsp;
+ >
 
 **Closing the current database**
 
-You can close a database to release the file.&nbsp; Most of Project Notes functionally is disabled when no database is open.
+You can close a database to release the file. > Most of Project Notes functionally is disabled when no database is open.
 
-&nbsp;
+ >
 
 **To close a database:**
 
 1. From the Project Notes **File** menu choose **Close Database** or click the Close Database icon on the toolbar.
 
-&nbsp;
+ >
 
 **Backing up the database**
 
 You can quickly make a copy of your currently open database.
 
-&nbsp;
+ >
 
 **To backup your database:**
 
@@ -62,9 +62,9 @@ You can quickly make a copy of your currently open database.
 
 # Searching The Database
 
-Project Notes provides a powerful search tool that searches the entire database.&nbsp; Project Notes can quickly search for any text, and provide quick navigation to found items by double clicking the results.&nbsp; The search honors all [Global Filters](<PresentingToClients.md>), so you can search while sharing your screen in a meeting with a customer.
+Project Notes provides a powerful search tool that searches the entire database. > Project Notes can quickly search for any text, and provide quick navigation to found items by double clicking the results. > The search honors all [Global Filters](<PresentingToClients>), so you can search while sharing your screen in a meeting with a customer.
 
-&nbsp;
+ >
 
 **To search the database:**
 
@@ -72,7 +72,7 @@ Project Notes provides a powerful search tool that searches the entire database.
 1. Next to the magnifying glass icon type in the text to search for.
 1. Press the **Return** key.
 
-&nbsp;
+ >
 
 **To open the record found in the search result:**
 
@@ -80,13 +80,13 @@ Project Notes provides a powerful search tool that searches the entire database.
 
 # Importing and Exporting Information
 
-&nbsp;
+ >
 
 **Exporting data**
 
-Project Notes can export data to an XML file.&nbsp; You can select individual items or entire tables of information to export.&nbsp; To learn more about the XML format go to [Project Notes XML](<ProjectNotesXML.md>).
+Project Notes can export data to an XML file. > You can select individual items or entire tables of information to export. > To learn more about the XML format go to [Project Notes XML](<ProjectNotesXML>).
 
-&nbsp;
+ >
 
 **To export all projects, people, clients, or tracker items to XML:**
 
@@ -97,7 +97,7 @@ Project Notes can export data to an XML file.&nbsp; You can select individual it
 1. Type in the file name without the extension.
 1. Click **Save**.
 
-&nbsp;
+ >
 
 **To export an individual item:**
 
@@ -107,13 +107,13 @@ Project Notes can export data to an XML file.&nbsp; You can select individual it
 1. Type in the file name without the extension.
 1. Click **Save**.
 
-&nbsp;
+ >
 
 **Importing data**
 
-Project Notes can import a properly constructed XML file. &nbsp; To learn more about the XML format go to [Project Notes XML](<ProjectNotesXML.md>).
+Project Notes can import a properly constructed XML file.  > To learn more about the XML format go to [Project Notes XML](<ProjectNotesXML>).
 
-&nbsp;
+ >
 
 **To import information:**
 
@@ -121,13 +121,13 @@ Project Notes can import a properly constructed XML file. &nbsp; To learn more a
 1. Type in the full file name and path or click the three dots to Select the the import file and click **Open**.
 1. Click **Import**.
 
-&nbsp;
+ >
 
 **Exiting Project Notes**
 
 You can exit Project Notes by clicking the close button on the window frame, or choosing **Exit** from the File menu.
 
-&nbsp;
+ >
 
 
 ***

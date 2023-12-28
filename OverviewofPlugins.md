@@ -2,9 +2,9 @@
 
 # Plugins Overview
 
-This section describes how Project Notes can be customized using the Python script language and other programming APIs.&nbsp; The Python run-time is distributed with Project Notes.&nbsp; Project Notes relies heavily on the Qt frameworks.
+This section describes how Project Notes can be customized using the Python script language and other programming APIs. > The Python run-time is distributed with Project Notes. > Project Notes relies heavily on the Qt frameworks.
 
-&nbsp;
+ >
 
 
 ***
