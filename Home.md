@@ -1,39 +1,33 @@
-### Project Notes
+# Introduction
 
-Project managers spend much of their time with accounting, tracking and reporting tasks.  By automating as much of these tasks, project managers can free up more time for project communication and team leadership.
+| ![Image](<lib/logo1024.png>) | **Project Notes** |
+| --- | :---: |
 
-The Project Notes Solution is designed to provide automation for the following tasks.
 
-* Meeting Notes & Action Items (v 1.0)
-* Emailed Meeting Minutes (v 1.0) - Via Scripting
-* Tracking Issues (v 1.0)
-* Tracking Risks (v 2.0)
-* Tracking Work Items(v 1.0)
-* Track Change Requests (v 2.0)
-* Support Scriptable Tasks (v 1.0)
-* Tracking Associated Files & Folders (v 1.0)
-* Tracking Project Budget (v 1.0) (Fields are Manual or populated via scripting)
-* Creating Status Reports in Excel (v 1.0) - Via Scripting
-* Creating Notes Reports in Excel (v 1.0) - Via Scripting
-* Creating Item Tracking Reports in Excel (v 1.0) - Via Scripting
-* Creating Change Request Reports in Excel ( v 1.0) - Via Scripting
-* Importing MS Project Earned Value Metrics (v 3.0)
+&nbsp;
 
-Key Features
+Project Notes is a powerful notes management and project metrics aggregator designed for project managers who manage multiple project teams on a regular basis.&nbsp; The aggregator provides an overall health check of active projects.&nbsp; For project meetings with specific team members, Project Notes organizes metrics, notes, and items to specific projects.
 
-* Local Database Copy for Work Anywhere Capabilities (v 1.0)
-* Fast Load Times (v 1.0)
-* Supports MacOS & Windows Platforms (v 1.0)
-* Support Android & iOS Platforms (v 3.0)
-* Customizable Plugins (v 1.0) - Via wxLua
-* Customizable Plugins (v 3.0) - Via PyQt Script
-* Everything Searchable
-* Spell Checking
-* Script Configuration Variable (store Configuration items for scripts)
-* Support for formatted HTML/RTF text (v 3.0)
-* Support for multi-threaded (v 3.0)
-* Support for font size adjustment in display???? (v 3.0)
-* Customizable Project List Filter (v 3.0)
-* Customizable Item List Filter (v 1.0)
-* Custom sort options for grids (v 1.0)
-* Multi-Select most items for export or custom scripts (v 3.0)
+The integrated Python script language makes Project Notes easy to customize to specific needs.&nbsp; Using the Python, Project Notes can be integrated with many different enterprise applications and external data sources.
+
+&nbsp;
+
+Project managers spend much of their time accounting, tracking and reporting tasks.&nbsp; By automating as much of these tasks, project managers can free up more time for project communication and team leadership.&nbsp; The Project Notes platform is designed to help project managers automate many regular tasks.
+
+&nbsp;
+
+* Meeting Notes \& Action Items
+* Emailed Meeting Minutes
+* Tracking Risks \& Issues
+* Tracking Work Items
+* Track Change Requests
+* Tracking Associated Files \& Folders
+* Creating Status Reports in Excel (Windows Only)
+* Creating Notes Reports in Excel (Windows Only)
+* Creating Item Tracking Reports in Excel (Windows Only)
+
+&nbsp;
+
+
+***
+_Created with the Personal Edition of HelpNDoc: [How to Protect Your PDFs with Encryption and Passwords](<https://www.helpndoc.com/step-by-step-guides/how-to-generate-an-encrypted-password-protected-pdf-document/>)_

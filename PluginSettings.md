@@ -52,5 +52,8 @@ Each plugin can have it's own settings.&nbsp; Settings are stored in the registr
 1. Type in the property value.
 1. Click **Close**.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Easily create iPhone documentation](<https://www.helpndoc.com/feature-tour/iphone-website-generation>)_

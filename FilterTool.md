@@ -97,6 +97,8 @@ Clearing the filter on a single column can be done without impacting filters on 
 
 Your filter is not active until you click **Apply**.&nbsp; If you have not clicked **Apply**, click **Cancel** to close the **Filter Tool**.
 
+&nbsp;
+
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Easily create iPhone documentation](<https://www.helpndoc.com/feature-tour/iphone-website-generation>)_

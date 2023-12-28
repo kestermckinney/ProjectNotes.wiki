@@ -93,5 +93,8 @@ A new project item will default to a **Tracker Item** for the selected project.&
 
 Items that are not in a light gray font may be edited by selecting from drop down values, typing in dates, Item Name, or Description.&nbsp; For more advanced editing options see [Action Item Detail Page](<ActionItemDetailPage.md>).
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Easily create iPhone documentation](<https://www.helpndoc.com/feature-tour/iphone-website-generation>)_

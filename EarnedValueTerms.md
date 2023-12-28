@@ -12,6 +12,8 @@
 | **CPI** | The cost performance index (CPI) is the budgeted cost of work performed divided by the actual cost.&nbsp; Values greater than 1 indicate greater project profitability. |
 
 
+&nbsp;
+
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Write eBooks for the Kindle](<https://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle>)_

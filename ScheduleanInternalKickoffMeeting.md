@@ -14,5 +14,8 @@ The **Schedule Internal Kickoff** plugin automatically populates the title of yo
 1. Edit your meeting time and contents in **Outlook**.
 1. Click **Send** to send the email.
 
+&nbsp;
+
+
 ***
 _Created with the Personal Edition of HelpNDoc: [Ensure High-Quality Documentation with HelpNDoc's Hyperlink and Library Item Reports](<https://www.helpndoc.com/feature-tour/advanced-project-analyzer/>)_
