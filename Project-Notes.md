@@ -1,7 +1,7 @@
 ## Table of contents
 
 - [Introduction](<Home>)
-  - [What's new](<Whatsnew>)
+  - [Release Notes](<Release Notes>)
   - [Cornerstone Installation and Setup](<CornerstoneInstallationandSetup>)
   - [Getting Started](<GettingStarted>)
   - [System Requirements](<SystemRequirements>)
