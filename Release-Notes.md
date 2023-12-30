@@ -1,7 +1,3 @@
-# What's new
-
-## Release Notes
-
 ### Version 3.1.0
 
 #### New Features
