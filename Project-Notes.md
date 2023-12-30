@@ -1,5 +1,3 @@
-# Project Notes
-
 ## Table of contents
 
 - [Introduction](<Home>)
