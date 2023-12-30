@@ -1,15 +1,15 @@
 # What's new
 
-# Release Notes
+## Release Notes
 
-Version 3.1.0
+### Version 3.1.0
 
-New Features
+#### New Features
   * Inline spell checking throughout the application
   * Paste Unformatted text
   * Font size is adjustable throughout the application for presenting purposes
 
-Fixes
+#### Fixes
   * Copying a meeting copies attendees
   * Copying a project copies team members
   * Right-click add to dictionary fixes
@@ -17,7 +17,7 @@ Fixes
   * Drop downs not saving values that weren't selected, typed in values are allowed now
   * Note editor moving scroll bars and loosing undo buffer when loosing focus
 
-Version 3.0.0
+### Version 3.0.0
   * A Near Complete Rewrite
   * Moved to a Single Document Interface from a Multi-Document Interface
   * Migrated to the Qt based platform from wxWidgets
@@ -31,9 +31,9 @@ Version 3.0.0
   * Application renamed to "Project Notes 3" to allow for side by side install
     - to be renamed later without the " 34"
 
-Version 1.2.0
+### Version 1.2.0
 
-Fixes
+#### Fixes
   * Changes to Tracker/Action item comments change the updated date
   * Removed unused fields from the PCR template
   * Fixed error when double clicking a new action item
@@ -42,20 +42,20 @@ Fixes
   * Fixed various spelling errors
   * Fixed help file spellings
 
-Version 1.1.5
+### Version 1.1.5
 
-New Features
+#### New Features
   * Many help file additions including custom plugins
 
-Fixes
+#### Fixes
   * Status report date in email header incorrect
   * PO Totals fixed on Cornerstone status report
 
-Version 1.1.4
+### Version 1.1.4
   * New Features
   * Default meeting location added to global settings
 
-Fixes
+#### Fixes
   * XML Import can ignore record identifiers from other databases
   * Tracker report crashes when no items present
   * Find and replace crashes in a cell
@@ -65,29 +65,29 @@ Fixes
   * People list not refreshing when you add a company name
   * Some screens flickered while refreshing after an import
 
-Version 1.1.2
+### Version 1.1.2
 
-New Features
+#### New Features
   * Job Title added to contacts import export
   * Role added to project imports
   * Stack dump added to LuaConsole
 
-Fixes
+#### Fixes
   * People filter when using a text filter
   * Import of projects not working on Active status
   * Tracker Report and other XML items not sorting
 
-Version 1.1.0
+### Version 1.1.0
 
-New Features
+#### New Features
   * Integrated help system
 
-Fixes
+#### Fixes
   * Item Tracker list crashes when enabling/disabling filter
 
-Version 1.0.5
+### Version 1.0.5
 
-Initial Release
+#### Initial Release
   * Project earned value tracking
   * Project team member tracking
   * Project artifacts tracking
@@ -99,7 +99,7 @@ Initial Release
   * Full Windows COM functionality in Lua using LuaCOM
   * Simple Lua script editing
 
-Included Plugins
+#### Included Plugins
   * Microsoft Outlook import/export
   * Send common meeting invites
   * Send standard formatted email messages to team members
@@ -108,7 +108,7 @@ Included Plugins
   * Generate new project documents from templates
   * Open the plugin editor
 
-Cornerstone Controls
+#### Cornerstone Controls
   * Generate status reports from IFS
   * Import project earned value metrics from IFS
   * Automatically check and map standard network drives

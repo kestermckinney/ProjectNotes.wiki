@@ -1,7 +1,4 @@
-# Cornerstone Installation and Setup
-
-# Creating Your Main Database
-
+# Getting Started
 Start Project Notes do the following items:
 
 **To create a new database:**
@@ -11,11 +8,9 @@ Start Project Notes do the following items:
 4. Click **Save**.
 
 # Setting Yourself as the Project Manager
-
 You will need to setup yourself to manage all of the projects.First you need to add yourself to the [People List](<PeopleListPage>) and [Client List](<ClientListPage>).Then setup the Project Notes [Preferences](<Preferences>).
 
 **To setup Project Notes:**
-
 1. Choose **Clients** from the **View** menu.
 2. Choose **New Item** from the **Edit** menu.
 3. Type in ***"Your Company Name.*"** in the new row.
