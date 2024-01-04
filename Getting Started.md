@@ -14,7 +14,7 @@ Once your clients and people are setup, you will need to tell Project Notes whic
 
 ## Plugin Settings
 
-Project notes helps you find and generate artifacts related to your project. In order to do this you need to configure the plugins. The [Global Settings](<Global Settings>) plugin sets up the project location and any other specific information related to your implementation of Project Notes. Custom plugins can overwrite the [Global Settings](<Global Settings>) Python plugin. For more information, plugin providers should add a help item to the help menu.
+Project notes helps you find and generate artifacts related to your project. In order to do this you need to configure the plugins. The [Global Settings](<Global Settings Plugin>) plugin sets up the project location and any other specific information related to your implementation of Project Notes. Custom plugins can overwrite the [Global Settings](<Global Settings Plugin>) Python plugin. For more information, plugin providers should add a help item to the help menu.
 
 ## Populating Your Project Data And Plugins
 

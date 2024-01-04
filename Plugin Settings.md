@@ -18,7 +18,7 @@ The Python script specifies which events it will handle. The table below describ
 | event\_data\_rightclick | Makes the plugin appear in the Right-Click on a list, and is called when the menu option is chosen. |
 
 **Properties**
-Each plugin can have it's own settings. Settings are stored in the registry on Windows computers and in a configuration file on MacOS and Linux computers. Settings values are stored as text. The settings in the [Global Settings](<GlobalSettings>) plugin are shared by multiple plugins.
+Each plugin can have it's own settings. Settings are stored in the registry on Windows computers and in a configuration file on MacOS and Linux computers. Settings values are stored as text. The settings in the [Global Settings](<Global Settings Plugin>) plugin are shared by multiple plugins.
 
 **To change a property:**
 1. From Project Notes **Plugins** menu choose **Plugin Settings**.
