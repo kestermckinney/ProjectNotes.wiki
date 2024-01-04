@@ -4,7 +4,7 @@
 The Project Page provides a place to keep key project information where you can quickly access it. You can maintain information manually or use a custom plugin to import the information automatically. Financial numbers will only show if **Internal Items** has been selected in the **View** menu.
 
 **To open a project:**
-1. From the [Project List Page](<ProjectListPage>), double-click the project row number.
+1. From the [Project List Page](<Project List Page>), double-click the project row number.
 
 **To view project status information:**
 1. Click the **Status** tab from the Project Page.
