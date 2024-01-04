@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 | ![Image](<lib/logo1024.png>) | **Project Notes** |
 | --- | :---: |
@@ -18,6 +18,10 @@ Project managers spend much of their time accounting, tracking and reporting tas
 * Creating Status Reports in Excel (Windows Only)
 * Creating Notes Reports in Excel (Windows Only)
 * Creating Item Tracking Reports in Excel (Windows Only)
+
+---
+
+## Table of Contents
 
 - [Introduction](<Home>)
   - [Release Notes](<Release Notes>)
