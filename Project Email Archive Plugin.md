@@ -1,4 +1,4 @@
-## Archiving Project Related Emails (Windows Only)
+**(Windows Only)**
 
 The **Archive Project Email** plugin automatically exports Outlook emails related to a project into the specified **Project Folder**. The plugin looks for the Project Number in the email subject in order to determine if it is a related email. The email files are given a unique name that includes the date and time they were sent. The plugin will not overwrite existing files, so it can be ran as many times as needed to capture the most current email. Warning: The plugin can take a long time depending up the amount of email to be scanned and your network connection.
 

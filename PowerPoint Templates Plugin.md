@@ -1,4 +1,5 @@
-## Quickly Creating a Project Power Point (Windows Only)
+**(Windows Only)**
+## Quickly Creating a Project Power Point
 
 You can quickly fill out key project values in a Power Point Document related. The **Get PowerPoint Template** copies the selected PowerPoint template to the project meeting minutes folder and fills out basic project information. The new document is added to the list of project artifacts found in the **File/Folder Locations** list in the [Project Information Panel](<Project Page>).
 
