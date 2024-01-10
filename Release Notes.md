@@ -1,3 +1,9 @@
+### Version 3.1.2
+
+#### Fixes
+  * Note not exporting via XML from a project
+  * Priority color not showing - combo box not checking forground and background color
+
 ### Version 3.1.0
 
 #### New Features
