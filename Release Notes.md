@@ -1,3 +1,9 @@
+### Version 3.1.3
+
+#### New Features
+  * Page state saved, navigating to the same project puts you back where you were before
+  * Page history menu, the most recent 15 pages are stored
+
 ### Version 3.1.2
 
 #### Fixes
