@@ -1,3 +1,10 @@
+### Version 3.1.5
+
+#### Fixes
+  * Right-click new item crashes application
+  * Data not updating on related pages when changed
+  * Sometimes action items are showing when sending meeting notes
+
 ### Version 3.1.3
 
 #### New Features
