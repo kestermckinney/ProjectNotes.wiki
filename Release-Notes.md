@@ -1,3 +1,15 @@
+### Version 3.1.7
+
+#### New Features
+  * Added new email features in common.py
+  * Added copy location path to clipboard plugin
+  * Added send location file as an attachment plugin
+
+#### Fixes
+  * Fixed export for plugin to work correctly when sorting the table view
+  * Added the project name and project number to the project locations export
+  * Added a delete function the XML import, see help in application
+
 ### Version 3.1.5
 
 #### Fixes
