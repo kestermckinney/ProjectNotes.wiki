@@ -137,7 +137,7 @@ Project Notes looks in the plugins folder for custom Python plugins. Any files i
 Project Notes uses Hunspell dictionary files. Create a build step to copy the dictionary files and dictionary configuration to the build folder.
 
 #### Build Step 2 Values
-* Command: copy
+* Command: xcopy
 * Arguments:  /I /Y /F /E "%{sourceDir}/dictionary" "%{buildDir}/%{ActiveProject:BuildConfig:Type}/dictionary"
 * Working directory: %{buildDir}\%{ActiveProject:BuildConfig:Type}
 
