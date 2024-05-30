@@ -1,3 +1,9 @@
+### Version 3.2.0
+
+#### New Features
+  * Code updated to support Qt 6.5.3
+  * PyQt6 replaced PyQt6 for plugins
+
 ### Version 3.1.7
 
 #### New Features
