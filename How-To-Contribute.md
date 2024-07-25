@@ -141,15 +141,6 @@ Project Notes uses Hunspell dictionary files. Create a build step to copy the di
 * Arguments:  /I /Y /F /E "%{sourceDir}/dictionary" "%{buildDir}/%{ActiveProject:BuildConfig:Type}/dictionary"
 * Working directory: %{buildDir}\%{ActiveProject:BuildConfig:Type}
 
-#### Build Step 3 Values
-* Command: xcopy
-* Arguments:  /F /Y "%{sourceDir}/help/build/qthelp/Project Notes.qhc*" "%{buildDir}/%{ActiveProject:BuildConfig:Type}/docs/Project Notes.qhc*"
-* Working directory: %{buildDir}\%{ActiveProject:BuildConfig:Type}
-
-#### Build Step 4 Values
-* Command: xcopy
-* Arguments:  /F /Y "%{sourceDir}/help/build/qthelp/Project Notes.qch*" "%{buildDir}/%{ActiveProject:BuildConfig:Type}/docs/Project Notes.qch*"
-* Working directory: %{buildDir}\%{ActiveProject:BuildConfig:Type}
 
 ### Edit the project file
 Edit the Qt project file to find your include and library paths.  See the example config below:

@@ -1,3 +1,10 @@
+### Version 3.2.1
+
+#### New Features
+  * Code updated to support Qt 6.7.2
+  * Removed help system and replaced it with readthedocs.io solution
+  
+
 ### Version 3.2.0
 
 #### New Features
