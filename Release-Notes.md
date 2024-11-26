@@ -1,3 +1,10 @@
+### Version 3.3.0
+
+#### New Features
+  * Added get_data, and update_data
+  * Added support for multi-threaded calls to get_data, and update_data
+  * Removed wait cursor from all plugin calls
+
 ### Version 3.2.1
 
 #### New Features
