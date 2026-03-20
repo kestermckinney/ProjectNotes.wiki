@@ -1,9 +1,60 @@
-### Version 3.3.0
+### Version 4.1.0
 
 #### New Features
-  * Added get_data, and update_data
-  * Added support for multi-threaded calls to get_data, and update_data
-  * Removed wait cursor from all plugin calls
+  * Added export for tracker items plugin
+  * Added quick team member add
+  * Added inserting and deleting replication
+  * Added ability to filter out Cancelled and Deferred items by default
+
+#### Improvements
+  * Complete refactor of C++ code for improved performance
+  * Refactored Python code to use standard naming conventions
+  * Python string and loops optimization
+  * Modularized database structure files
+  * Updated application_version table schema and upgrade logic
+
+#### Fixes
+  * Fixed AppSettings crash on close
+  * Fixed Search Page failing bug
+  * Removed file watcher and replaced it with polling for better stability
+  * Fixed menus and crash when editing meeting and email types
+  * Fixed Filter Dialog display and behavior
+  * Fixed record lock issue and reloading of edited records
+  * Fixed column colors and HTML text rendering in search
+  * Fixed checking for removing people from team by changing their name
+  * Fixed file watcher reset when app gets focus
+  * Various upgrade fixes
+
+### Version 4.0.0
+
+#### New Features
+  * Updated to Qt 6.10.0
+  * Added IFS Sync integration
+  * Added File Finder functionality
+  * Added GraphAPI integration for calendar and contact operations
+  * Added Template add-ins support
+  * Improved file locking mechanism
+  * New email type handling
+
+#### Improvements
+  * Complete restructure of PNDatabaseObjects and PNSQLQueryModel
+  * Many plugin system fixes and improvements
+  * Added callable update_data and get_data methods for plugins
+  * Added skip and top features to get_data method
+  * Improved plugin processing and module reloading
+  * Updated installer to reduce duplicate files
+  * Enhanced LogViewer to handle large files
+
+#### Fixes
+  * Many sync fixes and improvements
+  * Fixed XML Import and reworked data display refresh
+  * Fixed meeting creation and tracker report generation
+  * Fixed embedded icons display
+  * Fixed SSRS report generation
+  * Fixed file select button delegate
+  * Fixed email type handling
+  * Improved thread completion on app exit
+  * Various menu and dialog state save fixes
 
 ### Version 3.2.1
 
