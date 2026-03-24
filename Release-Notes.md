@@ -1,3 +1,46 @@
+### Version 5.0.0
+
+#### New Features
+  * Added cloud synchronization via SqliteSyncPro with support for:
+    - Self-hosted PostgREST servers for complete data sovereignty
+    - Supabase cloud hosting for managed database services
+    - Transparent background synchronization that runs while the application operates
+    - Row-level AES-256-GCM encryption for sensitive data protection
+  * Database synchronization simplifies setup — no manual configuration of database files across machines needed
+  * New **File > Cloud Sync Settings...** menu option to configure cloud connection parameters:
+    - Host type selection (Self-Hosted or Supabase)
+    - PostgREST server URL for self-hosted deployments
+    - Email and password for authentication
+    - Optional encryption passphrase for data at rest and in transit
+    - Supabase anonymous key for cloud deployments
+  * Automatic table discovery — only tables with required sync columns (id, updateddate, syncdate) are synchronized
+  * Manual encryption key support for advanced integration scenarios
+
+#### Documentation Improvements
+  * Significantly expanded View Menu documentation with detailed explanations and examples
+  * Expanded History Menu documentation explaining page state persistence and history navigation
+  * Added comprehensive Log Viewer documentation to Plugins Menu
+  * Completely rewrote "Presenting to Clients" section with strategies for using Internal Items and Filter Tool to hide sensitive information from clients
+  * Major rewrite of "Adding Functionality" documentation covering:
+    - Plugin architecture (main thread vs background threads)
+    - Auto-reload mechanism for rapid plugin development
+    - Complete explanation of required global variables (pluginname, plugindescription, pluginmenus, plugintimerevent)
+    - QSettings usage for plugin configuration storage
+    - Settings dialog best practices with PyQt6 examples
+    - Detailed explanation of embedded Python functions (projectnotes.update_data and projectnotes.get_data)
+    - Critical warnings about delete attribute and foreign key relationship dangers
+  * Added Built-In Standard Plugins overview explaining configurability and highlighting IFS plugin compatibility notes
+  * Added comprehensive "Variable Replacement in Plugins" section explaining:
+    - XML tree path syntax: `[$tablename.columnname.rownumber]`
+    - Relationship between plugin configurations and XML data
+    - Real-world examples for My Shortcuts, template documents, and email configuration
+  * Renamed all image files with meaningful names (e.g., icon-navigate-back.png, icon-new-item.png, etc.)
+  * Enhanced standard plugin settings documentation with practical configuration examples
+
+#### Fixes
+  * Fixed internal column not hiding in Project Notes table when "View Internal Items" is unchecked
+  * Fixed formatting in Edit Menu documentation (added blank lines before numbered lists for proper markdown rendering)
+
 ### Version 4.1.0
 
 #### New Features
