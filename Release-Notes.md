@@ -15,6 +15,27 @@
     - Supabase anonymous key for cloud deployments
   * Automatic table discovery — only tables with required sync columns (id, updateddate, syncdate) are synchronized
   * Manual encryption key support for advanced integration scenarios
+- **Database Cloud Syncing** — Added SQLite sync to cloud, simplifying database setup across machines
+- **Sync All** — New "Sync All" menu option to synchronize all project data at once
+- **Sync Status** — Sync status is now displayed in the interface
+- **Drag and Drop** — Support for dragging and dropping file names and contact info
+- **Export Tracker Items Plugin** — New plugin for exporting tracker items
+- **Quick Team Member Add** — Added quick team member add functionality
+
+### Improvements
+
+- UI improvements when selecting records
+- Performance optimizations throughout the application
+- Added ability to filter out Cancelled and Deferred items by default
+- Python plugin code optimized (string and loop improvements, standard naming conventions)
+- Added defaults to plugin settings
+- Additional logging added for sync operations
+- Refactored C++ codebase for maintainability
+- Modularized database structure files
+- Updated Python plugin field names for v5.0.0 database schema
+- Updated application_version table schema and upgrade logic
+- Cross-thread row change propagation now uses Qt signals/slots
+- Removed duplicate row ID in XML export
 
 #### Documentation Improvements
   * Significantly expanded View Menu documentation with detailed explanations and examples
@@ -40,6 +61,23 @@
 #### Fixes
   * Fixed internal column not hiding in Project Notes table when "View Internal Items" is unchecked
   * Fixed formatting in Edit Menu documentation (added blank lines before numbered lists for proper markdown rendering)
+  * Fixed many issues with Copy Record
+  * Fixed delete check search
+  * Fixed update check for delete flag
+  * Fixed Search Page failing bug
+  * Fixed column colors and HTML text rendering in search
+  * Fixed AppSettings crash on close
+  * Fixed intermittent QTableView repaint after updateDisplayData
+  * Fixed Preferences dialog
+  * Fixed Filter Dialog and added save for last location in additional dialogs
+  * Fixed plugin items for Apple
+  * Fixed exported email dates in plugins
+  * Fixed menus and crash when editing meeting and email types
+  * Fixed record lock issue and reloading of edited records
+  * Fixed release build on Windows to find PostgreSQL drivers
+  * Fixed debug build include
+  * Revamped record update processing from imports
+  * Removed extra database upgrade steps
 
 ### Version 4.1.0
 
