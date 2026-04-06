@@ -1,6 +1,12 @@
 ### Version 5.0.0
 
 #### New Features
+  * Added macOS installer with:
+    - Signed and notarized `.pkg` installer built via `productbuild`
+    - DMG wrapping for distribution
+    - Embedded Python.framework bundled inside the app bundle
+    - Hardened-runtime entitlements for embedded Python
+  * Plugins can now be placed in the user's home folder (`~/ProjectNotes/plugins/`) in addition to the application plugins folder, making it easier to add custom plugins without modifying the application directory
   * Added cloud synchronization via SqliteSyncPro with support for:
     - Self-hosted PostgREST servers for complete data sovereignty
     - Supabase cloud hosting for managed database services
