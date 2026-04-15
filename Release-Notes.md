@@ -1,3 +1,23 @@
+### Version 5.0.1
+
+#### New Features
+  * **Mobile companion app (iOS)** — New `ProjectNotesMobile` app built with Qt Quick/QML providing a native mobile interface for the same SQLite database, including:
+    - Projects list, project details, and team members
+    - People and clients pages with detail views
+    - Project notes with action item detail pages
+    - Project tracker with tracker item details and comments
+    - Project locations, status items, and meeting attendees
+    - All-items view across projects
+    - Sync settings and preferences pages
+    - Tab-bar and hamburger drawer navigation
+    - iOS app icon set and launch screen
+  * **Shared core library (`ProjectNotesCore`)** — Common database objects and query model code extracted into a shared library used by both the desktop and mobile targets
+  * **Quick Search toolbar** — A live filter search box added to the desktop toolbar that instantly narrows the current page's table view as you type; clears automatically when navigating to a different page
+
+#### Fixes
+  * Fixed debug build to not produce the release package
+  * Various build system improvements to support both desktop and mobile targets
+
 ### Version 5.0.0
 
 #### New Features
