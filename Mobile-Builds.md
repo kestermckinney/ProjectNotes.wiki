@@ -18,8 +18,8 @@ Install:
 
 - **Xcode**
 - **Xcode Command Line Tools**
-- **Qt 6.10.x for iOS**
-- **Qt 6.10.x for macOS**
+- **Qt 6.11.1 for iOS**
+- **Qt 6.11.1 for macOS**
 
 On Apple Silicon, the current CMake file expects the simulator build to use **x86_64 iOS simulator binaries**. Install Rosetta if needed:
 
@@ -28,6 +28,8 @@ softwareupdate --install-rosetta --agree-to-license
 ```
 
 ### Install vcpkg iOS dependencies
+
+Use Qt **6.11.1** for both the iOS kit and the host macOS kit. Qt 6.10 has a proxy sort/filter issue that affects Project Notes' sorted and filtered views.
 
 The mobile app hard-codes OpenSSL lookup paths inside `ProjectNotesMobile/CMakeLists.txt`, so you should install the required iOS triplets explicitly:
 
@@ -57,7 +59,7 @@ Then build and run from Qt Creator.
 - It also links `SqliteSyncProLib`.
 - The current iOS deployment target is **iOS 16.0**.
 - The app icon and `Info.plist` are stored under `ProjectNotesMobile/ios/`.
-- There is no separate iOS packaging script in this repo today; distribution is still a developer build workflow rather than a published App Store pipeline.
+- `packaging/ios/build_appstore.sh` builds, archives, exports, and can upload an App Store build. It is intended for a macOS/Xcode environment with the required signing credentials and App Store Connect API credentials configured.
 
 ---
 

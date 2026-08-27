@@ -8,7 +8,7 @@ This page covers the current installer workflows for Windows and macOS.
 |---|---|---|
 | Windows | Supported | NSIS installer available |
 | macOS | Supported | Signed and notarized installer workflow available |
-| Linux | Not available yet | No official packaging script yet |
+| Linux | Supported | Distributed as a self-hosted Flatpak |
 
 ## Windows Installer
 
@@ -107,13 +107,6 @@ packaging/macos/output/
 
 ## Linux Packaging
 
-There is currently **no official Linux installer**.
+Project Notes is published as a self-hosted Flatpak with automatic updates. See [Installing on Linux](https://github.com/kestermckinney/ProjectNotes/blob/main/docs/Introduction/InstallLinux.md) for installation and update instructions.
 
-Future Linux packaging work may include:
-
-- AppImage
-- `.deb`
-- `.rpm`
-- CPack-based archives
-
-For now, Linux users are expected to build locally and run from the build tree.
+AppImage, `.deb`, `.rpm`, and CPack archives are not currently published.

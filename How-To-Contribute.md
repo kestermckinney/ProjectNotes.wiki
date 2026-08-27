@@ -19,6 +19,11 @@ The build documentation is split across focused pages:
 - [[Desktop Builds]]
 - [[Installer Builds]]
 - [[Mobile Builds]]
+- [[Architecture and Design]]
+
+## Roadmap
+
+Planned work is tracked in the public [Project Notes — High Level Roadmap](https://github.com/users/kestermckinney/projects/4/views/1). Check it before starting a larger feature and link related issues or pull requests to the relevant roadmap item.
 
 ## Repository Layout
 
@@ -40,12 +45,11 @@ Documents/Projects/
 |---|---|
 | Windows | Installer available |
 | macOS | Installer available |
-| Linux | No official installer yet |
-| iOS | Developer build workflow only |
+| Linux | Self-hosted Flatpak available |
+| iOS | App Store archive/export script available on macOS |
 | Android | Planned |
 
 ## Suggested Next Improvements
 
-- Add Linux packaging notes when the first distro package is created
 - Replace hard-coded Python and vcpkg paths with configurable defaults
 - Add Android toolchain setup once mobile work starts

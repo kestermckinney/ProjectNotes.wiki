@@ -33,7 +33,7 @@ cmake -B build -G "Ninja" ^
     -DCMAKE_TOOLCHAIN_FILE=..\vcpkg\scripts\buildsystems\vcpkg.cmake ^
     -DCMAKE_BUILD_TYPE=Release
 
-cmake --build build --parallel
+cmake --build build --config Release --parallel
 ```
 
 ### Notes
@@ -55,7 +55,7 @@ Install:
 - **Xcode**
 - **Xcode Command Line Tools**
 - **Python 3.13** from [python.org](https://www.python.org/downloads/)
-- **Qt 6.10.x → macOS**
+- **Qt 6.11.1 → macOS**
 
 Recommended Homebrew tools:
 
@@ -102,10 +102,14 @@ cmake -B build \
     -DCMAKE_TOOLCHAIN_FILE=../vcpkg/scripts/buildsystems/vcpkg.cmake \
     -DCMAKE_BUILD_TYPE=Release
 
-cmake --build build --parallel
+cmake --build build --config Release --parallel
 ```
 
 ### Notes
+
+The QML desktop build is the default desktop target. The legacy Widgets frontend is retained for compatibility but is off by default; add `-DBUILD_WIDGETS_LEGACY=ON` only when you need it.
+
+Use Qt **6.11.1** on macOS. Qt 6.10 has a proxy sort/filter issue that affects the application's `SortFilterProxyModel` views. Update the embedded PyQt6 wheels to the matching 6.11 series as described in [[Build Prerequisites]].
 
 The macOS build includes post-build steps that:
 
@@ -117,7 +121,7 @@ The macOS build includes post-build steps that:
 
 ## Linux
 
-Linux builds are supported for development, but there is **no official Linux installer/package yet**.
+Project Notes is distributed for Linux as a self-hosted Flatpak. Source builds are also supported for development.
 
 ### Install prerequisites
 
@@ -131,13 +135,13 @@ sudo apt install qt6-base-dev qt6-base-dev-tools qt6-tools-dev qt6-tools-dev-too
 sudo apt install libgl1-mesa-dev libhunspell-dev libssl-dev
 ```
 
-Python is the main version-sensitive dependency on Linux. The current CMake logic expects **Python 3.14 development headers**:
+Python is the main version-sensitive dependency on Linux. The current CMake logic requires **Python 3.12 development headers or newer**:
 
 ```bash
-sudo apt install python3.14-dev
+sudo apt install python3.12-dev
 ```
 
-If your distro does not ship Python 3.14 yet, you will either need to install it separately or relax the version requirement in the build files.
+If your distro provides a newer supported Python, CMake accepts it. Use the matching `python3-dev` package name on distributions that do not package Python 3.12 separately.
 
 ### Configure and build
 
@@ -145,10 +149,10 @@ If your distro does not ship Python 3.14 yet, you will either need to install it
 cmake -B build \
     -DCMAKE_BUILD_TYPE=Release
 
-cmake --build build --parallel
+cmake --build build --config Release --parallel
 ```
 
 ### Notes
 
-- Linux users are expected to run from the build tree or package it locally for their distro.
+- Linux users can run from the build tree during development. For end users, use the [Flatpak installation guide](https://github.com/kestermckinney/ProjectNotes/blob/main/docs/Introduction/InstallLinux.md).
 - If you prefer to use `vcpkg` on Linux, you can, but today the simpler path is to rely on distro packages for Linux desktop development.
